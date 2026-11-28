@@ -19,6 +19,8 @@ training web shop by Testsmith, automated with **Playwright** and **TypeScript**
 clean, and with defects planted by its authors. The same suite runs against both builds, so every defect it
 reports on the bug build is confirmed by the same check passing on the clean one.
 
+## At a glance
+
 |                        |                                                                                                                                                                         |
 | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **System under test**  | Practice Software Testing v5.0 with bugs (third-party training site, hosted); the clean build as the reference                                                          |
